@@ -41,7 +41,7 @@ winHud.destroy();
 
 # setText
 ```javascript
-worldHud setText ( String text )
+setText ( String text )
 ```
 
 _Устанавливает текст HUD_
@@ -60,7 +60,7 @@ winHud.setText('Win step 2');
 
 # set
 ```javascript
-worldHud set ( Object property )
+set ( Object property )
 ```
 
 _Устанавливает свойства HUD_
