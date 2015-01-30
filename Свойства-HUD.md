@@ -60,7 +60,7 @@ String align = "left"
 
 # position
 
-__
+_Позиция HUD_
 
 ```javascript
 Object position = {
