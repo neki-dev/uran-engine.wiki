@@ -38,12 +38,12 @@ String font = "Arial"
 
 ***
 
-# bold
+# style
 
-_Жирный шрифт_
+_Стиль шрифта_
 
 ```javascript
-Boolean bold = false
+String style = ""
 ```
 
 ***
