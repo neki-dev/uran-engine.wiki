@@ -8,49 +8,49 @@ Boolean toggle = true
 
 ***
 
-# color
+# textColor
 
-_Цвет шрифта_
+_Цвет текста_
 
 ```javascript
-String color = "#ffffff"
+String textColor = "#fff"
 ```
 
 ***
 
-# size
+# textSize
 
-_Размер шрифта_
+_Размер текста_
 
 ```javascript
-Number size = 14
+Number textSize = 14
 ```
 
 ***
 
-# font
+# textFont
 
-_Название шрифта_
+_Шрифт текста_
 
 ```javascript
-String font = "Arial"
+String textFont = "Arial"
 ```
 
 ***
 
-# style
+# textStyle
 
-_Стиль шрифта_
+_Стиль текста_
 
 ```javascript
-String style = ""
+String textStyle = ""
 ```
 
 ***
 
 # align
 
-_Позиционирование текста_
+_Позиционирование HUD_
 
 ```javascript
 String align = "left"
