@@ -1,19 +1,19 @@
 # createHud
 ```javascript
-worldHud createHud ( String text = "", Object property = null )
+worldHud createHud ( Object property = null )
 ```
 
 _Создает новый HUD_
 
 **Необязательные аргументы** 
 
-* **text**: Текст HUD
 * **property**: Массив свойств HUD
 
 **Пример**
 
 ```javascript
-var winHud = createHud('Win step 1', {
+var winHud = createHud({
+	text: 'Win step 1',
 	position: { 
 		x: 10, 
 		y: 24
@@ -39,25 +39,6 @@ winHud.destroy();
 
 ***
 
-# setText
-```javascript
-setText ( String text )
-```
-
-_Устанавливает текст HUD_
-
-**Аргументы** 
-
-* **text**: Текст HUD
-
-**Пример**
-
-```javascript
-winHud.setText('Win step 2');
-```
-
-***
-
 # set
 ```javascript
 set ( Object property )
@@ -74,7 +55,7 @@ _Устанавливает свойства HUD_
 ```javascript
 winHud.set({
 	color: '#FF8400',
-	bold: true
+	style: 'bold'
 });
 ```
 
@@ -95,4 +76,26 @@ _Получает свойство HUD_
 
 ```javascript
 var color = winHud.get('color');
+```
+
+***
+
+# isLocated
+```javascript
+Boolean isLocated ( Number x, Number y )
+```
+
+_Проверяет вхождение HUD в указанные координаты_
+
+**Аргументы** 
+
+* **x**: Координата X
+* **y**: Координата Y 
+
+**Пример**
+
+```javascript
+if(winHud.isLocated(100, 100)) {
+	console.log('Position (100; 100) in HUD');
+}
 ```
