@@ -63,7 +63,9 @@ Number textSize = 14
 _Отступ текста_
 
 ```javascript
-Array textPadding = [ 0, 0, 0, 0 ]
+Array textPadding = [ 
+	0, 0, 0, 0 
+]
 ```
 
 ***
