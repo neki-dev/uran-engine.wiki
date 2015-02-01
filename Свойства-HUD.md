@@ -1,6 +1,6 @@
-# toggle
+# toggle 
 
-_Видимость HUD_
+> Видимость HUD
 
 ```javascript
 Boolean toggle = true
@@ -10,7 +10,7 @@ Boolean toggle = true
 
 # background
 
-_Цвет фона HUD_
+> Цвет фона HUD
 
 ```javascript
 String background = null
@@ -20,7 +20,7 @@ String background = null
 
 # sprite
 
-_Изображение HUD_
+> Изображение HUD
 
 ```javascript
 String sprite = null
@@ -30,7 +30,7 @@ String sprite = null
 
 # text
 
-_Текст HUD_
+> Текст HUD
 
 ```javascript
 String text = null
@@ -40,7 +40,7 @@ String text = null
 
 # textColor
 
-_Цвет текста_
+> Цвет текста
 
 ```javascript
 String textColor = "#fff"
@@ -50,7 +50,7 @@ String textColor = "#fff"
 
 # textSize
 
-_Размер текста_
+> Размер текста
 
 ```javascript
 Number textSize = 14
@@ -60,7 +60,7 @@ Number textSize = 14
 
 # textPadding
 
-_Отступ текста_
+> Отступ текста
 
 ```javascript
 Array textPadding = [ 
@@ -72,7 +72,7 @@ Array textPadding = [
 
 # textFont
 
-_Шрифт текста_
+> Шрифт текста
 
 ```javascript
 String textFont = "Arial"
@@ -82,7 +82,7 @@ String textFont = "Arial"
 
 # textStyle
 
-_Стиль текста_
+> Стиль текста
 
 ```javascript
 String textStyle = ""
@@ -92,7 +92,7 @@ String textStyle = ""
 
 # align
 
-_Позиционирование HUD_
+> Позиционирование HUD
 
 ```javascript
 String align = "left"
@@ -102,7 +102,7 @@ String align = "left"
 
 # position
 
-_Позиция HUD_
+> Позиция HUD
 
 ```javascript
 Object position = {
@@ -115,7 +115,7 @@ Object position = {
 
 # size
 
-_Размер HUD_
+> Размер HUD
 
 ```javascript
 Object size: {
