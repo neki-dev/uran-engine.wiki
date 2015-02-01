@@ -3,7 +3,7 @@
 worldHud createHud ( Object property = null )
 ```
 
-_Создает новый HUD_
+> Создает новый HUD
 
 **Необязательные аргументы** 
 
@@ -29,7 +29,7 @@ var winHud = createHud({
 void destroy ( )
 ```
 
-_Удаляет указанный HUD_
+> Удаляет указанный HUD
 
 **Пример**
 
@@ -44,7 +44,7 @@ winHud.destroy();
 set ( Object property )
 ```
 
-_Устанавливает свойства HUD_
+> Устанавливает свойства HUD
 
 **Аргументы** 
 
@@ -66,7 +66,7 @@ winHud.set({
 mix get ( String property )
 ```
 
-_Получает свойство HUD_
+> Получает свойство HUD
 
 **Аргументы** 
 
@@ -85,7 +85,7 @@ var color = winHud.get('color');
 Boolean isLocated ( Number x, Number y )
 ```
 
-_Проверяет вхождение HUD в указанные координаты_
+> Проверяет вхождение HUD в указанные координаты
 
 **Аргументы** 
 
