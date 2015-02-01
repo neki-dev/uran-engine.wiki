@@ -1,11 +1,9 @@
-
-
 # onHudClicked
 ```javascript
 onHudClicked ( worldHud target = null, Function callback )
 ```
 
-_Событие клика по HUD_
+> Событие клика по HUD
 
 **Аргументы** 
 
@@ -30,7 +28,7 @@ onHudClicked(function(data) {
 onHudMouseEnter ( worldHud target = null, Function callback )
 ```
 
-_Событие входа мышки в HUD_
+> Событие входа мышки в HUD
 
 **Аргументы** 
 
@@ -55,7 +53,7 @@ onHudMouseEnter(function(data) {
 onHudMouseLeave ( worldHud target = null, Function callback )
 ```
 
-_Событие выхода мышки из HUD_
+> Событие выхода мышки из HUD
 
 **Аргументы** 
 
