@@ -18,7 +18,7 @@ var winHud = createHud({
 		x: 10, 
 		y: 24
 	},
-	color: '#fff'
+	textColor: '#eee'
 });
 ```
 
@@ -54,8 +54,8 @@ _Устанавливает свойства HUD_
 
 ```javascript
 winHud.set({
-	color: '#FF8400',
-	style: 'bold'
+	textColor: '#FF8400',
+	textStyle: 'bold'
 });
 ```
 
