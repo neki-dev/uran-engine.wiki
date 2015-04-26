@@ -1,4 +1,4 @@
-# onHudClicked
+# onClickedHud
 ```javascript
 onHudClicked ( worldHud target = null, Function callback )
 ```
@@ -23,7 +23,7 @@ onHudClicked(function(data) {
 
 ***
 
-# onHudMouseEnter
+# onMouseEnterHud
 ```javascript
 onHudMouseEnter ( worldHud target = null, Function callback )
 ```
@@ -48,7 +48,7 @@ onHudMouseEnter(function(data) {
 
 ***
 
-# onHudMouseLeave
+# onMouseLeaveHud
 ```javascript
 onHudMouseLeave ( worldHud target = null, Function callback )
 ```
@@ -68,5 +68,29 @@ onHudMouseLeave ( worldHud target = null, Function callback )
 ```javascript
 onHudMouseLeave(function(data) {
 	console.log('Mouse leave from: "' + this.text + '"');
+});
+```
+***
+
+# onHudUpdate
+```javascript
+onHudUpdate ( worldHud | worldHudName target = null, Function callback )
+```
+
+> Событие обновления HUD
+
+**Аргументы** 
+
+* **callback**: Функция обратного вызова
+
+**Необязательные аргументы**
+
+* **target**: HUD события
+
+**Пример**
+
+```javascript
+onHudUpdate(score, function(data) {
+	console.log(this.name + ' updated');
 });
 ```
