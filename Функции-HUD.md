@@ -24,6 +24,25 @@ var winHud = createHud({
 
 ***
 
+# selectHud
+```javascript
+Array selectHud ( String name = null )
+```
+
+> Возвращает массив HUD с указанным именем
+
+**Необязательные аргументы** 
+
+* **name**: Название HUD
+
+**Пример**
+
+```javascript
+var hud = selectHud('Submit');
+```
+
+***
+
 # destroy
 ```javascript
 void destroy ( )
