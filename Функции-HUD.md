@@ -99,3 +99,52 @@ if(winHud.isLocated(100, 100)) {
 	console.log('Position (100; 100) in HUD');
 }
 ```
+
+***
+
+# onMap
+```javascript
+Boolean onMap ( )
+```
+
+> Проверяет нахождение объекта в пределах карты
+
+**Пример**
+
+```javascript
+if(!winHud.onMap()) {
+	console.log('HUD not display');
+}
+```
+
+***
+
+# isRender
+```javascript
+Boolean isRender ( )
+```
+
+> Проверяет отображение объекта
+
+**Пример**
+
+```javascript
+if(winHud.isRender()) {
+	console.log('HUD render');
+}
+```
+
+***
+
+# clone
+```javascript
+worldHud clone ( )
+```
+
+> Создает клон объекта
+
+**Пример**
+
+```javascript
+var playerTwo = player.clone();
+```
