@@ -107,13 +107,13 @@ if(winHud.isLocated(100, 100)) {
 Boolean onMap ( )
 ```
 
-> Проверяет нахождение объекта в пределах карты
+> Проверяет нахождение HUD в пределах карты
 
 **Пример**
 
 ```javascript
 if(!winHud.onMap()) {
-	console.log('HUD not display');
+	console.log('HUD leave from map');
 }
 ```
 
@@ -124,13 +124,13 @@ if(!winHud.onMap()) {
 Boolean isRender ( )
 ```
 
-> Проверяет отображение объекта
+> Проверяет отображение HUD на экране
 
 **Пример**
 
 ```javascript
 if(winHud.isRender()) {
-	console.log('HUD render');
+	console.log('HUD is render');
 }
 ```
 
