@@ -1,3 +1,23 @@
+# opacity
+
+> Непрозрачность HUD
+
+```javascript
+Float opacity = 1
+```
+
+***
+
+# angle
+
+> Угол поворота HUD
+
+```javascript
+Number angle = 0
+```
+
+***
+
 # toggle 
 
 > Видимость HUD
