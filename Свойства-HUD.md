@@ -3,7 +3,7 @@
 > Непрозрачность HUD
 
 ```javascript
-Float opacity = 1
+Number opacity = 1
 ```
 
 ***
