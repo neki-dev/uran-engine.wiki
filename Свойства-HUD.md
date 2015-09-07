@@ -1,3 +1,13 @@
+# index
+
+> Индекс поверхности HUD
+
+```javascript
+Number index = 1
+```
+
+***
+
 # opacity
 
 > Непрозрачность HUD
