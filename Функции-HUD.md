@@ -1,6 +1,6 @@
 # createHud
 ```javascript
-worldHud createHud ( Object property = null )
+Object createHud ( Object property = null )
 ```
 
 > Создает новый HUD
@@ -82,7 +82,7 @@ winHud.set({
 
 # get
 ```javascript
-mix get ( String property )
+Mix get ( String property )
 ```
 
 > Получает свойство HUD
