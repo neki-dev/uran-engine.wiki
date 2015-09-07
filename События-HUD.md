@@ -1,6 +1,6 @@
 # onClickedHud
 ```javascript
-onClickedHud ( worldHud | worldHud.name target = null, Function callback )
+onClickedHud ( Object | String target = null, Function callback )
 ```
 
 > Событие клика по HUD
@@ -25,7 +25,7 @@ onClickedHud(function(data) {
 
 # onMouseEnterHud
 ```javascript
-onMouseEnterHud ( worldHud | worldHud.name target = null, Function callback )
+onMouseEnterHud ( worldHud | worldHudName target = null, Function callback )
 ```
 
 > Событие входа мышки в HUD
