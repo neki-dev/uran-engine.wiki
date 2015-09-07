@@ -1,6 +1,6 @@
 # onClickedHud
 ```javascript
-onClickedHud ( worldHud target = null, Function callback )
+onClickedHud ( worldHud | worldHud.name target = null, Function callback )
 ```
 
 > Событие клика по HUD
@@ -25,7 +25,7 @@ onClickedHud(function(data) {
 
 # onMouseEnterHud
 ```javascript
-onMouseEnterHud ( worldHud target = null, Function callback )
+onMouseEnterHud ( worldHud | worldHud.name target = null, Function callback )
 ```
 
 > Событие входа мышки в HUD
@@ -50,7 +50,7 @@ onMouseEnterHud(function(data) {
 
 # onMouseLeaveHud
 ```javascript
-onMouseLeaveHud ( worldHud target = null, Function callback )
+onMouseLeaveHud ( worldHud | worldHud.name target = null, Function callback )
 ```
 
 > Событие выхода мышки из HUD
@@ -74,7 +74,7 @@ onMouseLeaveHud(function(data) {
 
 # onHudUpdate
 ```javascript
-onHudUpdate ( worldHud | worldHudName target = null, Function callback )
+onHudUpdate ( worldHud | worldHud.name target = null, Function callback )
 ```
 
 > Событие обновления HUD
