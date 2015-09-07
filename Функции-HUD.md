@@ -60,7 +60,7 @@ winHud.destroy();
 
 # set
 ```javascript
-set ( Object property )
+void set ( Object property )
 ```
 
 > Устанавливает свойства HUD
