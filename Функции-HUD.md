@@ -157,7 +157,7 @@ if(winHud.isRender()) {
 
 # clone
 ```javascript
-worldHud clone ( )
+Object clone ( )
 ```
 
 > Создает клон объекта
