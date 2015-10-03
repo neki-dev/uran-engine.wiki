@@ -1,1 +1,4 @@
-Welcome to the uranEngine wiki!
+-
+**Ознакомиться с функционалом движка можно на странице:**
+
+**www.uranengine.ru/manual**
